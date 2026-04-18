@@ -4,10 +4,10 @@ import { ArrowRight, Calendar } from "lucide-react";
 export default function Blog() {
   const posts = [
     {
-      title: "The ROI of Digital Transformation in Legacy Industries",
-      date: "Oct 12, 2024",
-      excerpt: "Analyzing how traditional manufacturing firms are leveraging digital tools to create new revenue streams and why execution often fails.",
-      slug: "roi-digital-transformation"
+      title: "Traditional Marketing To Digital Marketing In Nepal",
+      date: "April 19, 2026",
+      excerpt: "A short 1-2 sentence compelling summary of what your blog is about. You can replace this text.",
+      slug: "my-first-blog"
     },
     {
       title: "Navigating Post-Merger Cultural Integration",

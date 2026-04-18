@@ -8,7 +8,7 @@ export function Footer() {
         <div className="flex-between" style={{ alignItems: 'flex-start', flexWrap: 'wrap', gap: '2rem' }}>
           
           <div style={{ maxWidth: '300px' }}>
-            <h3 style={{ marginBottom: '1rem' }}>J.Doe <span style={{ color: 'var(--accent-primary)' }}>MBA</span></h3>
+            <h3 style={{ marginBottom: '1rem' }}>Purushottam <span style={{ color: 'var(--accent-primary)' }}>Mallick</span></h3>
             <p style={{ fontSize: '0.875rem' }}>Strategic business leader driving growth, operational excellence, and innovation.</p>
           </div>
 
