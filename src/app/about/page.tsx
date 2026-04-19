@@ -8,7 +8,7 @@ export default function About() {
           <div style={{ flex: '1 1 400px' }}>
             <h2 style={{ marginBottom: '1.5rem', fontSize: '1.75rem' }}>The Executive Summary</h2>
             <p style={{ marginBottom: '1.5rem', fontSize: '1.125rem' }}>
-              I am a results-oriented business leader with an MBA from [Your University]. I specialize in translating complex market data into actionable corporate strategies. Fast-paced, dynamic environments are where I thrive.
+              I am a results-oriented business leader with an MBA from SAIM University. I specialize in translating complex market data into actionable corporate strategies. Fast-paced, dynamic environments are where I thrive.
             </p>
             <p style={{ marginBottom: '1.5rem', fontSize: '1.125rem' }}>
               Throughout my career, I've cultivated a robust skill set spanning financial analysis, operations management, and cross-functional leadership, enabling me to drive growth initiatives from ideation to implementation.
@@ -31,7 +31,7 @@ export default function About() {
               
               <div style={{ marginBottom: '1.5rem' }}>
                 <div style={{ fontWeight: 600, color: 'var(--text-primary)', fontSize: '1.125rem' }}>Master of Business Administration (MBA)</div>
-                <div style={{ color: 'var(--accent-primary)', marginBottom: '0.5rem' }}>University of Excellence • Class of 2024</div>
+                <div style={{ color: 'var(--accent-primary)', marginBottom: '0.5rem' }}>SAIM University • Class of 2025</div>
                 <ul style={{ fontSize: '0.875rem', color: 'var(--text-secondary)', display: 'flex', flexDirection: 'column', gap: '0.25rem' }}>
                   <li>• Concentration: Strategy & Finance</li>
                   <li>• President, Management Consulting Club</li>
@@ -40,10 +40,10 @@ export default function About() {
               </div>
               
               <div>
-                <div style={{ fontWeight: 600, color: 'var(--text-primary)', fontSize: '1.125rem' }}>Bachelor of Science in Economics</div>
-                <div style={{ color: 'var(--accent-primary)', marginBottom: '0.5rem' }}>State University • 2018</div>
+                <div style={{ fontWeight: 600, color: 'var(--text-primary)', fontSize: '1.125rem' }}>Bachelor of Business Administration</div>
+                <div style={{ color: 'var(--accent-primary)', marginBottom: '0.5rem' }}>SAIM University • 2018</div>
                 <div style={{ fontSize: '0.875rem', color: 'var(--text-secondary)' }}>
-                  Graduated Cum Laude.
+                  Graduated.
                 </div>
               </div>
             </div>

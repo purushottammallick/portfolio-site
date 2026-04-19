@@ -15,6 +15,19 @@ export default function BlogPost() {
         <h1 style={{ marginBottom: '1rem' }}>Traditional Marketing To Digital Marketing In Nepal</h1>
         <p style={{ color: 'var(--text-muted)', marginBottom: '3rem' }}>April 19, 2026</p>
         
+        {/* Featured Video */}
+        <div style={{ marginBottom: '3rem', borderRadius: '0.5rem', overflow: 'hidden', boxShadow: '0 4px 6px -1px rgb(0 0 0 / 0.1)' }}>
+          {/* IMPORTANT: Save your video to your project's /public folder and name it 'blog-video.mp4' */}
+          <video 
+            controls 
+            width="100%" 
+            style={{ display: 'block', backgroundColor: '#000', maxHeight: '500px', objectFit: 'contain' }}
+          >
+            <source src="/blog-video.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        
         {/* Blog Content */}
         <div style={{ lineHeight: '1.8', fontSize: '1.125rem', color: 'var(--text-secondary)' }}>
           

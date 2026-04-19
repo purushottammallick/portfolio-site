@@ -40,7 +40,7 @@ export function Footer() {
         </div>
         
         <div style={{ borderTop: '1px solid var(--border-color)', marginTop: '3rem', paddingTop: '1.5rem', textAlign: 'center', fontSize: '0.875rem', color: 'var(--text-muted)' }}>
-          <p>&copy; {new Date().getFullYear()} J.Doe. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Purushottam Mallick. All rights reserved.</p>
         </div>
       </div>
 

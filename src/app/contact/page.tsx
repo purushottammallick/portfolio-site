@@ -34,7 +34,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <div style={{ fontWeight: 600 }}>Email</div>
-                  <a href="mailto:contact@example.com" style={{ color: 'var(--text-secondary)' }}>j.doe@example.com</a>
+                  <a href="mailto:contact@example.com" style={{ color: 'var(--text-secondary)' }}>purushottammallick84@gmail.com</a>
                 </div>
               </div>
               <div style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>
@@ -43,7 +43,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <div style={{ fontWeight: 600 }}>Phone</div>
-                  <a href="tel:+1234567890" style={{ color: 'var(--text-secondary)' }}>+1 (555) 123-4567</a>
+                  <a href="tel:+1234567890" style={{ color: 'var(--text-secondary)' }}>+977-9806815456</a>
                 </div>
               </div>
               <div style={{ display: 'flex', gap: '1rem', alignItems: 'center' }}>
@@ -52,7 +52,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <div style={{ fontWeight: 600 }}>Location</div>
-                  <div style={{ color: 'var(--text-secondary)' }}>New York, NY (Open to Relocation)</div>
+                  <div style={{ color: 'var(--text-secondary)' }}>Kathmandu, Nepal (Open to Relocation)</div>
                 </div>
               </div>
             </div>
